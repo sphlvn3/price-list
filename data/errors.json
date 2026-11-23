@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-22T07:37:46.631Z",
-  "clearedAt": "2026-11-22T07:37:11.395Z",
+  "generatedAt": "2026-11-23T08:24:46.087Z",
+  "clearedAt": "2026-11-23T08:24:12.083Z",
   "errors": [
     {
-      "id": "err_1795333066628_rfgtkj9",
-      "timestamp": "2026-11-22T07:37:46.628Z",
+      "id": "err_1795422286084_ftsggvk",
+      "timestamp": "2026-11-23T08:24:46.084Z",
       "severity": "error",
       "category": "HTTP_ERROR",
       "source": "collection",
@@ -15,14 +15,14 @@
       "details": {
         "error": "Could not find PDF URL in Volvo page",
         "url": "https://www.volvocars.com/tr/l/fiyat-listesi/",
-        "elapsed": 909,
+        "elapsed": 832,
         "isTimeout": false
       },
       "recovered": false
     },
     {
-      "id": "err_1795333066631_3y2gcj6",
-      "timestamp": "2026-11-22T07:37:46.631Z",
+      "id": "err_1795422286086_8pdnxbc",
+      "timestamp": "2026-11-23T08:24:46.086Z",
       "severity": "warning",
       "category": "DATA_QUALITY_ERROR",
       "source": "collection",
