@@ -1,0 +1,1248 @@
+{
+  "collectedAt": "2026-12-07T09:11:35.974Z",
+  "brand": "Škoda",
+  "brandId": "skoda",
+  "rowCount": 41,
+  "rows": [
+    {
+      "model": "Yeni Škoda Elroq",
+      "trim": "60 e-Prestige 190 PS",
+      "engine": "60 e-Prestige 190 PS",
+      "transmission": "",
+      "fuel": "Elektrik",
+      "priceRaw": "₺3.315.900",
+      "priceNumeric": 3315900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "priceListNumeric": 3315900,
+      "priceCampaignNumeric": 2482400,
+      "otvRate": 55,
+      "netPrice": 1774961.77,
+      "otvAmount": 976228.97,
+      "kdvAmount": 550238.15,
+      "mtvAmount": 6277,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 33333
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 33333
+        }
+      ]
+    },
+    {
+      "model": "Yeni Škoda Enyaq Coupé",
+      "trim": "60 e-Sportline 190 PS",
+      "engine": "60 e-Sportline 190 PS",
+      "transmission": "",
+      "fuel": "Elektrik",
+      "priceRaw": "₺4.200.900",
+      "priceNumeric": 4200900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 55,
+      "netPrice": 2250768.22,
+      "otvAmount": 1237922.52,
+      "kdvAmount": 697738.15,
+      "mtvAmount": 6277,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 33333
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 33333
+        }
+      ]
+    },
+    {
+      "model": "Yeni Škoda Enyaq Coupé",
+      "trim": "e-RS 340 PS 4x4",
+      "engine": "e-RS 340 PS 4x4",
+      "transmission": "",
+      "fuel": "Elektrik",
+      "priceRaw": "₺5.650.900",
+      "priceNumeric": 5650900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 75,
+      "netPrice": 2672029.48,
+      "otvAmount": 2004022.11,
+      "kdvAmount": 935210.32,
+      "mtvAmount": 31444,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 33333
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 33333
+        }
+      ]
+    },
+    {
+      "model": "Yeni Škoda Enyaq",
+      "trim": "60 e-Prestige 190 PS",
+      "engine": "60 e-Prestige 190 PS",
+      "transmission": "",
+      "fuel": "Elektrik",
+      "priceRaw": "₺4.100.900",
+      "priceNumeric": 4100900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 55,
+      "netPrice": 2197004.78,
+      "otvAmount": 1208352.63,
+      "kdvAmount": 681071.48,
+      "mtvAmount": 6277,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 33333
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 33333
+        }
+      ]
+    },
+    {
+      "model": "Škoda Fabia",
+      "trim": "Premium 1.0 TSI 115 PS DSG",
+      "engine": "Premium 1.0 TSI 115 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺2.010.900",
+      "priceNumeric": 2010900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "priceListNumeric": 2010900,
+      "priceCampaignNumeric": 1840500,
+      "otvRate": 80,
+      "netPrice": 925581.01,
+      "otvAmount": 740464.8,
+      "kdvAmount": 333209.16,
+      "mtvAmount": 3451,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 18519
+        }
+      ]
+    },
+    {
+      "model": "Škoda Fabia",
+      "trim": "Monte Carlo 1.5 TSI 150 PS DSG",
+      "engine": "Monte Carlo 1.5 TSI 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺2.270.900",
+      "priceNumeric": 2270900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 80,
+      "netPrice": 1044764.8,
+      "otvAmount": 835811.84,
+      "kdvAmount": 376115.33,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 18519
+        }
+      ]
+    },
+    {
+      "model": "Škoda Fabia",
+      "trim": "Monte Carlo 130 Edition 1.5 TSI 177 PS DSG",
+      "engine": "Monte Carlo 130 Edition 1.5 TSI 177 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺2.730.900",
+      "priceNumeric": 2730900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "priceListNumeric": 2730900,
+      "priceCampaignNumeric": 2389900,
+      "otvRate": 90,
+      "netPrice": 1191531.5,
+      "otvAmount": 1072378.35,
+      "kdvAmount": 452781.97,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 18519
+        }
+      ]
+    },
+    {
+      "model": "Škoda Scala",
+      "trim": "Elite 1.0 TSI 115 PS DSG",
+      "engine": "Elite 1.0 TSI 115 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺2.055.900",
+      "priceNumeric": 2055900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 80,
+      "netPrice": 946414.34,
+      "otvAmount": 757131.47,
+      "kdvAmount": 340709.16,
+      "mtvAmount": 3451,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Panoramik Cam Tavan (3-5)",
+          "price": 39352
+        }
+      ]
+    },
+    {
+      "model": "Škoda Scala",
+      "trim": "Premium 1.0 TSI 115 PS DSG",
+      "engine": "Premium 1.0 TSI 115 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺2.305.900",
+      "priceNumeric": 2305900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 80,
+      "netPrice": 1062155.08,
+      "otvAmount": 849724.06,
+      "kdvAmount": 382375.83,
+      "mtvAmount": 3451,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Panoramik Cam Tavan (3-5)",
+          "price": 39352
+        }
+      ]
+    },
+    {
+      "model": "Škoda Scala",
+      "trim": "Premium 1.5 TSI 150 PS DSG",
+      "engine": "Premium 1.5 TSI 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺2.560.900",
+      "priceNumeric": 2560900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 90,
+      "netPrice": 1116970.09,
+      "otvAmount": 1005273.09,
+      "kdvAmount": 424448.64,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Panoramik Cam Tavan (3-5)",
+          "price": 39352
+        }
+      ]
+    },
+    {
+      "model": "Škoda Scala",
+      "trim": "Monte Carlo 1.5 TSI 150 PS DSG",
+      "engine": "Monte Carlo 1.5 TSI 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺2.780.900",
+      "priceNumeric": 2780900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "priceListNumeric": 2780900,
+      "priceCampaignNumeric": 2389900,
+      "otvRate": 90,
+      "netPrice": 1213461.32,
+      "otvAmount": 1092115.19,
+      "kdvAmount": 461115.3,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Panoramik Cam Tavan (3-5)",
+          "price": 39352
+        }
+      ]
+    },
+    {
+      "model": "Škoda Octavia",
+      "trim": "Elite 1.5 TSI mHEV 150 PS DSG",
+      "engine": "Elite 1.5 TSI mHEV 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺2.780.900",
+      "priceNumeric": 2780900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 90,
+      "netPrice": 1213461.32,
+      "otvAmount": 1092115.19,
+      "kdvAmount": 461115.3,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Octavia",
+      "trim": "Premium 1.5 TSI mHEV 150 PS DSG",
+      "engine": "Premium 1.5 TSI mHEV 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺3.160.900",
+      "priceNumeric": 3160900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 90,
+      "netPrice": 1380127.99,
+      "otvAmount": 1242115.19,
+      "kdvAmount": 524448.64,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Octavia",
+      "trim": "Prestige 1.5 TSI mHEV 150 PS DSG",
+      "engine": "Prestige 1.5 TSI mHEV 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺3.460.900",
+      "priceNumeric": 3460900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 90,
+      "netPrice": 1511706.94,
+      "otvAmount": 1360536.24,
+      "kdvAmount": 574448.64,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Octavia",
+      "trim": "Sportline 1.5 TSI mHEV 150 PS DSG",
+      "engine": "Sportline 1.5 TSI mHEV 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺3.460.900",
+      "priceNumeric": 3460900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 90,
+      "netPrice": 1511706.94,
+      "otvAmount": 1360536.24,
+      "kdvAmount": 574448.64,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Octavia",
+      "trim": "RS 2.0 TSI 265 PS DSG",
+      "engine": "RS 2.0 TSI 265 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺5.670.900",
+      "priceNumeric": 5670900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 170,
+      "netPrice": 1742582.99,
+      "otvAmount": 2962391.09,
+      "kdvAmount": 940994.82,
+      "mtvAmount": 16737,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Octavia",
+      "trim": "Combi Sportline 1.5 TSI mHEV 150 PS DSG",
+      "engine": "Combi Sportline 1.5 TSI mHEV 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺3.560.900",
+      "priceNumeric": 3560900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 90,
+      "netPrice": 1555566.59,
+      "otvAmount": 1400009.93,
+      "kdvAmount": 591115.3,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Octavia",
+      "trim": "Combi RS 2.0 TSI 265 PS DSG",
+      "engine": "Combi RS 2.0 TSI 265 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺5.770.900",
+      "priceNumeric": 5770900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 170,
+      "netPrice": 1773447.19,
+      "otvAmount": 3014860.23,
+      "kdvAmount": 957661.48,
+      "mtvAmount": 16737,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Superb",
+      "trim": "Premium 1.5 TSI mHEV 150 PS DSG",
+      "engine": "Premium 1.5 TSI mHEV 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺3.775.900",
+      "priceNumeric": 3775900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 90,
+      "netPrice": 1649864.83,
+      "otvAmount": 1484878.35,
+      "kdvAmount": 626948.64,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Slovakya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Superb",
+      "trim": "Prestige 1,5 TSI  mHEV 150 PS DSG",
+      "engine": "Prestige 1,5 TSI  mHEV 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺4.745.900",
+      "priceNumeric": 4745900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "priceListNumeric": 4745900,
+      "priceCampaignNumeric": 3998900,
+      "otvRate": 100,
+      "netPrice": 1971538.29,
+      "otvAmount": 1971538.29,
+      "kdvAmount": 788615.32,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Slovakya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Superb",
+      "trim": "Sportline 1,5 TSI mHEV 150 PS DSG",
+      "engine": "Sportline 1,5 TSI mHEV 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺4.745.900",
+      "priceNumeric": 4745900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "priceListNumeric": 4745900,
+      "priceCampaignNumeric": 3770900,
+      "otvRate": 100,
+      "netPrice": 1971538.29,
+      "otvAmount": 1971538.29,
+      "kdvAmount": 788615.32,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Slovakya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Superb",
+      "trim": "Laurin & Klement Crystal 1,5 TSI mHEV 150 PS DSG",
+      "engine": "Laurin & Klement Crystal 1,5 TSI mHEV 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺5.195.900",
+      "priceNumeric": 5195900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 100,
+      "netPrice": 2159038.29,
+      "otvAmount": 2159038.29,
+      "kdvAmount": 863615.32,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Slovakya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Superb",
+      "trim": "Laurin & Klement Crystal 2,0 TDI 193 PS DSG 4x4",
+      "engine": "Laurin & Klement Crystal 2,0 TDI 193 PS  4x4",
+      "transmission": "DSG",
+      "fuel": "Dizel",
+      "priceRaw": "₺7.240.900",
+      "priceNumeric": 7240900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 170,
+      "netPrice": 2227150.9,
+      "otvAmount": 3786156.52,
+      "kdvAmount": 1202661.48,
+      "mtvAmount": 16737,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Slovakya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Superb",
+      "trim": "Laurin & Klement Crystal 2,0 TSI 265 PS DSG 4x4",
+      "engine": "Laurin & Klement Crystal 2,0 TSI 265 PS  4x4",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺7.340.900",
+      "priceNumeric": 7340900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 170,
+      "netPrice": 2258015.09,
+      "otvAmount": 3838625.66,
+      "kdvAmount": 1219328.15,
+      "mtvAmount": 16737,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Slovakya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Superb",
+      "trim": "Combi Prestige 1,5 TSI  mHEV 150 PS DSG",
+      "engine": "Combi Prestige 1,5 TSI  mHEV 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺4.865.900",
+      "priceNumeric": 4865900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 100,
+      "netPrice": 2021538.29,
+      "otvAmount": 2021538.29,
+      "kdvAmount": 808615.32,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Slovakya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Superb",
+      "trim": "Combi Laurin & Klement Crystal 1,5 TSI mHEV 150 PS DSG",
+      "engine": "Combi Laurin & Klement Crystal 1,5 TSI mHEV 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺5.315.900",
+      "priceNumeric": 5315900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 100,
+      "netPrice": 2209038.29,
+      "otvAmount": 2209038.29,
+      "kdvAmount": 883615.32,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Slovakya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Superb",
+      "trim": "Combi Laurin & Klement Crystal 2,0 TDI SCR 193 PS DSG 4x4",
+      "engine": "Combi Laurin & Klement Crystal 2,0 TDI SCR 193 PS  4x4",
+      "transmission": "DSG",
+      "fuel": "Dizel",
+      "priceRaw": "₺7.360.900",
+      "priceNumeric": 7360900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 170,
+      "netPrice": 2264187.93,
+      "otvAmount": 3849119.47,
+      "kdvAmount": 1222661.48,
+      "mtvAmount": 16737,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Slovakya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Superb",
+      "trim": "Combi Laurin & Klement Crystal 2,0 TSI 265 PS DSG 4x4",
+      "engine": "Combi Laurin & Klement Crystal 2,0 TSI 265 PS  4x4",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺7.460.900",
+      "priceNumeric": 7460900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 170,
+      "netPrice": 2295052.12,
+      "otvAmount": 3901588.61,
+      "kdvAmount": 1239328.15,
+      "mtvAmount": 16737,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Slovakya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        }
+      ]
+    },
+    {
+      "model": "Škoda Kamiq",
+      "trim": "Elite 1.0 TSI 115 PS DSG",
+      "engine": "Elite 1.0 TSI 115 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺2.150.900",
+      "priceNumeric": 2150900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "priceListNumeric": 2150900,
+      "priceCampaignNumeric": 1963700,
+      "otvRate": 80,
+      "netPrice": 990395.82,
+      "otvAmount": 792316.66,
+      "kdvAmount": 356542.5,
+      "mtvAmount": 3451,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Panoramik Cam Tavan (3-5)",
+          "price": 39352
+        }
+      ]
+    },
+    {
+      "model": "Škoda Kamiq",
+      "trim": "Premium 1.0 TSI 115 PS DSG",
+      "engine": "Premium 1.0 TSI 115 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺2.570.900",
+      "priceNumeric": 2570900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "priceListNumeric": 2570900,
+      "priceCampaignNumeric": 1999900,
+      "otvRate": 90,
+      "netPrice": 1122480.18,
+      "otvAmount": 1010232.16,
+      "kdvAmount": 426542.47,
+      "mtvAmount": 3451,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Panoramik Cam Tavan (3-5)",
+          "price": 39352
+        }
+      ]
+    },
+    {
+      "model": "Škoda Kamiq",
+      "trim": "Premium 1.5 TSI 150 PS DSG",
+      "engine": "Premium 1.5 TSI 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺2.710.900",
+      "priceNumeric": 2710900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 90,
+      "netPrice": 1182759.57,
+      "otvAmount": 1064483.61,
+      "kdvAmount": 449448.64,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Panoramik Cam Tavan (3-5)",
+          "price": 39352
+        }
+      ]
+    },
+    {
+      "model": "Škoda Kamiq",
+      "trim": "Monte Carlo 1.5 TSI 150 PS DSG",
+      "engine": "Monte Carlo 1.5 TSI 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺2.880.900",
+      "priceNumeric": 2880900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "priceListNumeric": 2880900,
+      "priceCampaignNumeric": 2389900,
+      "otvRate": 90,
+      "netPrice": 1257320.97,
+      "otvAmount": 1131588.87,
+      "kdvAmount": 477781.97,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 18519
+        },
+        {
+          "name": "Panoramik Cam Tavan (3-5)",
+          "price": 39352
+        }
+      ]
+    },
+    {
+      "model": "Škoda Karoq",
+      "trim": "Premium 1.5 TSI 150 PS DSG",
+      "engine": "Premium 1.5 TSI 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺3.320.900",
+      "priceNumeric": 3320900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 90,
+      "netPrice": 1450303.46,
+      "otvAmount": 1305273.12,
+      "kdvAmount": 551115.32,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Elektrikli Açılabilir Panoramik Cam Tavan (3-5)",
+          "price": 41667
+        }
+      ]
+    },
+    {
+      "model": "Škoda Karoq",
+      "trim": "Yeni Prestige 1.5 TSI 150 PS DSG",
+      "engine": "Yeni Prestige 1.5 TSI 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺4.080.900",
+      "priceNumeric": 4080900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "priceListNumeric": 4080900,
+      "priceCampaignNumeric": 3060500,
+      "otvRate": 100,
+      "netPrice": 1694454.93,
+      "otvAmount": 1694454.93,
+      "kdvAmount": 677781.97,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Elektrikli Açılabilir Panoramik Cam Tavan (3-5)",
+          "price": 41667
+        }
+      ]
+    },
+    {
+      "model": "Škoda Karoq",
+      "trim": "Sportline 1.5 TSI 150 PS DSG",
+      "engine": "Sportline 1.5 TSI 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺4.080.900",
+      "priceNumeric": 4080900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "priceListNumeric": 4080900,
+      "priceCampaignNumeric": 3151800,
+      "otvRate": 100,
+      "netPrice": 1694454.93,
+      "otvAmount": 1694454.93,
+      "kdvAmount": 677781.97,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Elektrikli Açılabilir Panoramik Cam Tavan (3-5)",
+          "price": 41667
+        }
+      ]
+    },
+    {
+      "model": "Škoda Kodiaq",
+      "trim": "Premium 1.5 TSI mHEV 150 PS DSG",
+      "engine": "Premium 1.5 TSI mHEV 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺4.050.900",
+      "priceNumeric": 4050900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 100,
+      "netPrice": 1681954.96,
+      "otvAmount": 1681954.96,
+      "kdvAmount": 672781.98,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "7 Kişilik Versiyon (3-5)",
+          "price": 46296
+        }
+      ]
+    },
+    {
+      "model": "Škoda Kodiaq",
+      "trim": "Prestige 1.5 TSI  mHEV 150 PS DSG",
+      "engine": "Prestige 1.5 TSI  mHEV 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺4.750.900",
+      "priceNumeric": 4750900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "priceListNumeric": 4750900,
+      "priceCampaignNumeric": 3998900,
+      "otvRate": 100,
+      "netPrice": 1973621.63,
+      "otvAmount": 1973621.63,
+      "kdvAmount": 789448.65,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "7 Kişilik Versiyon (3-5)",
+          "price": 46296
+        }
+      ]
+    },
+    {
+      "model": "Škoda Kodiaq",
+      "trim": "Sportline 1.5 TSI mHEV 150 PS DSG",
+      "engine": "Sportline 1.5 TSI mHEV 150 PS",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺4.900.900",
+      "priceNumeric": 4900900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 100,
+      "netPrice": 2036121.63,
+      "otvAmount": 2036121.63,
+      "kdvAmount": 814448.65,
+      "mtvAmount": 6014,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "7 Kişilik Versiyon (3-5)",
+          "price": 46296
+        }
+      ]
+    },
+    {
+      "model": "Škoda Kodiaq",
+      "trim": "Prestige 2.0 TDI SCR 193 PS DSG 4x4",
+      "engine": "Prestige 2.0 TDI SCR 193 PS  4x4",
+      "transmission": "DSG",
+      "fuel": "Dizel",
+      "priceRaw": "₺6.750.900",
+      "priceNumeric": 6750900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 170,
+      "netPrice": 2075916.33,
+      "otvAmount": 3529057.76,
+      "kdvAmount": 1120994.82,
+      "mtvAmount": 16737,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "7 Kişilik Versiyon (3-5)",
+          "price": 46296
+        }
+      ]
+    },
+    {
+      "model": "Škoda Kodiaq",
+      "trim": "Sportline 2.0 TDI SCR 193 PS DSG 4x4",
+      "engine": "Sportline 2.0 TDI SCR 193 PS  4x4",
+      "transmission": "DSG",
+      "fuel": "Dizel",
+      "priceRaw": "₺7.000.900",
+      "priceNumeric": 7000900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 170,
+      "netPrice": 2153076.82,
+      "otvAmount": 3660230.6,
+      "kdvAmount": 1162661.48,
+      "mtvAmount": 16737,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "7 Kişilik Versiyon (3-5)",
+          "price": 46296
+        }
+      ]
+    },
+    {
+      "model": "Škoda Kodiaq",
+      "trim": "RS 2.0 TSI 265 PS DSG 4x4",
+      "engine": "RS 2.0 TSI 265 PS  4x4",
+      "transmission": "DSG",
+      "fuel": "Benzin",
+      "priceRaw": "₺7.400.900",
+      "priceNumeric": 7400900,
+      "brand": "Škoda",
+      "modelYear": "2026",
+      "otvRate": 170,
+      "netPrice": 2276533.61,
+      "otvAmount": 3870107.14,
+      "kdvAmount": 1229328.15,
+      "mtvAmount": 16737,
+      "trafficRegistrationFee": 8194.1,
+      "origin": "Çekya",
+      "optionalEquipment": [
+        {
+          "name": "Metalik Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "Exclusive Renk (3-5)",
+          "price": 21930
+        },
+        {
+          "name": "7 Kişilik Versiyon (3-5)",
+          "price": 46296
+        }
+      ]
+    }
+  ]
+}
