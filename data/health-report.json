@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T12:08:23.773Z",
-  "date": "2026-12-09",
+  "generatedAt": "2026-12-10T14:55:20.497Z",
+  "date": "2026-12-10",
   "totalBrands": 18,
   "successful": 18,
   "failed": 0,
@@ -12,7 +12,7 @@
       "count": 46,
       "error": null,
       "usedFallback": false,
-      "elapsed": 6498
+      "elapsed": 5431
     },
     {
       "brand": "skoda",
@@ -20,7 +20,7 @@
       "count": 41,
       "error": null,
       "usedFallback": false,
-      "elapsed": 3840
+      "elapsed": 2837
     },
     {
       "brand": "renault",
@@ -28,7 +28,7 @@
       "count": 25,
       "error": null,
       "usedFallback": false,
-      "elapsed": 302
+      "elapsed": 157
     },
     {
       "brand": "toyota",
@@ -36,7 +36,7 @@
       "count": 51,
       "error": null,
       "usedFallback": false,
-      "elapsed": 616
+      "elapsed": 629
     },
     {
       "brand": "hyundai",
@@ -44,7 +44,7 @@
       "count": 35,
       "error": null,
       "usedFallback": false,
-      "elapsed": 681
+      "elapsed": 939
     },
     {
       "brand": "peugeot",
@@ -52,7 +52,7 @@
       "count": 21,
       "error": null,
       "usedFallback": false,
-      "elapsed": 3408
+      "elapsed": 6479
     },
     {
       "brand": "byd",
@@ -60,7 +60,7 @@
       "count": 2,
       "error": null,
       "usedFallback": false,
-      "elapsed": 2328
+      "elapsed": 1112
     },
     {
       "brand": "opel",
@@ -68,7 +68,7 @@
       "count": 16,
       "error": null,
       "usedFallback": false,
-      "elapsed": 3143
+      "elapsed": 2486
     },
     {
       "brand": "citroen",
@@ -76,7 +76,7 @@
       "count": 32,
       "error": null,
       "usedFallback": false,
-      "elapsed": 1400
+      "elapsed": 1702
     },
     {
       "brand": "bmw",
@@ -84,7 +84,7 @@
       "count": 66,
       "error": null,
       "usedFallback": true,
-      "elapsed": 1874
+      "elapsed": 10652
     },
     {
       "brand": "mercedes",
@@ -92,7 +92,7 @@
       "count": 31,
       "error": null,
       "usedFallback": false,
-      "elapsed": 5669
+      "elapsed": 4767
     },
     {
       "brand": "ford",
@@ -100,7 +100,7 @@
       "count": 29,
       "error": null,
       "usedFallback": false,
-      "elapsed": 3023
+      "elapsed": 2051
     },
     {
       "brand": "dacia",
@@ -108,7 +108,7 @@
       "count": 14,
       "error": null,
       "usedFallback": false,
-      "elapsed": 141
+      "elapsed": 47
     },
     {
       "brand": "nissan",
@@ -116,7 +116,7 @@
       "count": 23,
       "error": null,
       "usedFallback": false,
-      "elapsed": 1296
+      "elapsed": 432
     },
     {
       "brand": "honda",
@@ -124,7 +124,7 @@
       "count": 6,
       "error": null,
       "usedFallback": false,
-      "elapsed": 387
+      "elapsed": 299
     },
     {
       "brand": "seat",
@@ -132,7 +132,7 @@
       "count": 6,
       "error": null,
       "usedFallback": false,
-      "elapsed": 2054
+      "elapsed": 1488
     },
     {
       "brand": "kia",
@@ -140,7 +140,7 @@
       "count": 31,
       "error": null,
       "usedFallback": false,
-      "elapsed": 385
+      "elapsed": 308
     },
     {
       "brand": "volvo",
@@ -148,7 +148,7 @@
       "count": 34,
       "error": null,
       "usedFallback": true,
-      "elapsed": 948
+      "elapsed": 344
     }
   ]
 }
