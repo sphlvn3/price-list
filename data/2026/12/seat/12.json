@@ -1,0 +1,83 @@
+{
+  "collectedAt": "2026-12-12T15:11:18.248Z",
+  "brand": "SEAT",
+  "brandId": "seat",
+  "rowCount": 5,
+  "rows": [
+    {
+      "model": "Ibiza",
+      "trim": "Style Plus",
+      "engine": "1.0 TSI 116 PS",
+      "transmission": "Otomatik (DSG)",
+      "fuel": "Benzin",
+      "priceRaw": "1.650.000 TL",
+      "priceNumeric": 1650000,
+      "brand": "SEAT",
+      "priceListNumeric": 1985100,
+      "powerHP": 116,
+      "engineDisplacement": "1.0L",
+      "engineType": "TSI",
+      "transmissionType": "DSG"
+    },
+    {
+      "model": "Arona",
+      "trim": "Style Plus",
+      "engine": "1.0 TSI 116 PS",
+      "transmission": "Otomatik (DSG)",
+      "fuel": "Benzin",
+      "priceRaw": "1.804.400 TL",
+      "priceNumeric": 1804400,
+      "brand": "SEAT",
+      "priceListNumeric": 2050100,
+      "powerHP": 116,
+      "engineDisplacement": "1.0L",
+      "engineType": "TSI",
+      "transmissionType": "DSG"
+    },
+    {
+      "model": "Leon",
+      "trim": "Style",
+      "engine": "1.5 eTSI 116 PS",
+      "transmission": "Otomatik (DSG)",
+      "fuel": "Hybrid",
+      "priceRaw": "2.560.100 TL",
+      "priceNumeric": 2560100,
+      "brand": "SEAT",
+      "powerHP": 116,
+      "engineDisplacement": "1.5L",
+      "engineType": "eTSI",
+      "transmissionType": "DSG"
+    },
+    {
+      "model": "Leon",
+      "trim": "FR",
+      "engine": "1.5 eHybrid 204 PS",
+      "transmission": "Otomatik (DSG)",
+      "fuel": "Hybrid",
+      "priceRaw": "2.930.250 TL",
+      "priceNumeric": 2930250,
+      "brand": "SEAT",
+      "powerHP": 204,
+      "engineDisplacement": "1.5L",
+      "engineType": "eHybrid",
+      "transmissionType": "DSG",
+      "isHybrid": true,
+      "isPlugInHybrid": true
+    },
+    {
+      "model": "Ateca",
+      "trim": "Style Plus",
+      "engine": "1.5 EcoTSI ACT 150 PS",
+      "transmission": "Otomatik (DSG)",
+      "fuel": "Benzin",
+      "priceRaw": "2.221.100 TL",
+      "priceNumeric": 2221100,
+      "brand": "SEAT",
+      "priceListNumeric": 2665100,
+      "powerHP": 150,
+      "engineDisplacement": "1.5L",
+      "engineType": "EcoTSI ACT",
+      "transmissionType": "DSG"
+    }
+  ]
+}
