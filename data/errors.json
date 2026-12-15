@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14T15:01:07.349Z",
-  "clearedAt": "2026-12-14T15:00:39.341Z",
+  "generatedAt": "2026-12-15T19:54:55.847Z",
+  "clearedAt": "2026-12-15T19:54:28.119Z",
   "errors": [
     {
-      "id": "err_1797260467347_jb68uui",
-      "timestamp": "2026-12-14T15:01:07.347Z",
+      "id": "err_1797364495844_gzh2hey",
+      "timestamp": "2026-12-15T19:54:55.844Z",
       "severity": "error",
       "category": "HTTP_ERROR",
       "source": "collection",
@@ -15,14 +15,14 @@
       "details": {
         "error": "HTTP 403: Could not fetch Volvo page",
         "url": "https://www.volvocars.com/tr/l/fiyat-listesi/",
-        "elapsed": 83,
+        "elapsed": 86,
         "isTimeout": false
       },
       "recovered": false
     },
     {
-      "id": "err_1797260467349_kg9ddvd",
-      "timestamp": "2026-12-14T15:01:07.349Z",
+      "id": "err_1797364495846_qpni69h",
+      "timestamp": "2026-12-15T19:54:55.847Z",
       "severity": "warning",
       "category": "DATA_QUALITY_ERROR",
       "source": "collection",
