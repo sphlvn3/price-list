@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-20T05:46:57.239Z",
-  "clearedAt": "2026-12-20T05:46:28.427Z",
+  "generatedAt": "2026-12-21T06:37:39.313Z",
+  "clearedAt": "2026-12-21T06:37:05.816Z",
   "errors": [
     {
-      "id": "err_1797745617238_p7h17zj",
-      "timestamp": "2026-12-20T05:46:57.238Z",
+      "id": "err_1797835059312_eviv0l6",
+      "timestamp": "2026-12-21T06:37:39.312Z",
       "severity": "error",
       "category": "HTTP_ERROR",
       "source": "collection",
       "brand": "Volvo",
       "brandId": "volvo",
       "code": "COLLECTION_FAILED",
-      "message": "Failed to collect Volvo: HTTP 403: Could not fetch Volvo page",
+      "message": "Failed to collect Volvo: Could not find PDF URL in Volvo page",
       "details": {
-        "error": "HTTP 403: Could not fetch Volvo page",
+        "error": "Could not find PDF URL in Volvo page",
         "url": "https://www.volvocars.com/tr/l/fiyat-listesi/",
-        "elapsed": 200,
+        "elapsed": 1724,
         "isTimeout": false
       },
       "recovered": false
     },
     {
-      "id": "err_1797745617239_yg4hopk",
-      "timestamp": "2026-12-20T05:46:57.239Z",
+      "id": "err_1797835059313_ffxs8zw",
+      "timestamp": "2026-12-21T06:37:39.313Z",
       "severity": "warning",
       "category": "DATA_QUALITY_ERROR",
       "source": "collection",
