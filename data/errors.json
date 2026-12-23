@@ -1,10 +1,41 @@
 {
-  "generatedAt": "2026-12-22T07:10:23.476Z",
-  "clearedAt": "2026-12-22T07:09:50.212Z",
+  "generatedAt": "2026-12-23T06:45:22.116Z",
+  "clearedAt": "2026-12-23T06:44:26.167Z",
   "errors": [
     {
-      "id": "err_1797923423474_krgtf98",
-      "timestamp": "2026-12-22T07:10:23.474Z",
+      "id": "err_1798008298299_fyzxhob",
+      "timestamp": "2026-12-23T06:44:58.299Z",
+      "severity": "error",
+      "category": "HTTP_ERROR",
+      "source": "collection",
+      "brand": "Peugeot",
+      "brandId": "peugeot",
+      "code": "COLLECTION_FAILED",
+      "message": "Failed to collect Peugeot: All 5 proxies failed for peugeot",
+      "details": {
+        "error": "All 5 proxies failed for peugeot",
+        "url": "https://kampanya.peugeot.com.tr/fiyat-listesi/fiyatlar.pdf",
+        "elapsed": 23274,
+        "isTimeout": false
+      },
+      "recovered": false
+    },
+    {
+      "id": "err_1798008298302_hqq1msk",
+      "timestamp": "2026-12-23T06:44:58.302Z",
+      "severity": "warning",
+      "category": "DATA_QUALITY_ERROR",
+      "source": "collection",
+      "brand": "Peugeot",
+      "brandId": "peugeot",
+      "code": "USING_FALLBACK_DATA",
+      "message": "Using fallback data for Peugeot (21 rows)",
+      "recovered": true,
+      "recoveryMethod": "Used previous day data"
+    },
+    {
+      "id": "err_1798008322114_3w4ifvd",
+      "timestamp": "2026-12-23T06:45:22.114Z",
       "severity": "error",
       "category": "HTTP_ERROR",
       "source": "collection",
@@ -15,14 +46,14 @@
       "details": {
         "error": "Could not find PDF URL in Volvo page",
         "url": "https://www.volvocars.com/tr/l/fiyat-listesi/",
-        "elapsed": 903,
+        "elapsed": 766,
         "isTimeout": false
       },
       "recovered": false
     },
     {
-      "id": "err_1797923423476_oxsn9ut",
-      "timestamp": "2026-12-22T07:10:23.476Z",
+      "id": "err_1798008322116_8ujy3zu",
+      "timestamp": "2026-12-23T06:45:22.116Z",
       "severity": "warning",
       "category": "DATA_QUALITY_ERROR",
       "source": "collection",
@@ -35,17 +66,17 @@
     }
   ],
   "summary": {
-    "total": 2,
+    "total": 4,
     "byCategory": {
-      "HTTP_ERROR": 1,
-      "DATA_QUALITY_ERROR": 1
+      "HTTP_ERROR": 2,
+      "DATA_QUALITY_ERROR": 2
     },
     "bySeverity": {
-      "error": 1,
-      "warning": 1
+      "error": 2,
+      "warning": 2
     },
     "bySource": {
-      "collection": 2
+      "collection": 4
     }
   }
 }
