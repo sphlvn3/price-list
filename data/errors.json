@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T06:54:51.926Z",
-  "clearedAt": "2026-12-24T06:54:00.473Z",
+  "generatedAt": "2026-12-25T07:12:45.119Z",
+  "clearedAt": "2026-12-25T07:11:57.013Z",
   "errors": [
     {
-      "id": "err_1798095271733_h0vmnh0",
-      "timestamp": "2026-12-24T06:54:31.733Z",
+      "id": "err_1798182746944_t48b0qh",
+      "timestamp": "2026-12-25T07:12:26.944Z",
       "severity": "error",
       "category": "HTTP_ERROR",
       "source": "collection",
@@ -15,14 +15,14 @@
       "details": {
         "error": "All 5 proxies failed for peugeot",
         "url": "https://kampanya.peugeot.com.tr/fiyat-listesi/fiyatlar.pdf",
-        "elapsed": 23014,
+        "elapsed": 22877,
         "isTimeout": false
       },
       "recovered": false
     },
     {
-      "id": "err_1798095271736_57y51f2",
-      "timestamp": "2026-12-24T06:54:31.736Z",
+      "id": "err_1798182746947_bnhdymt",
+      "timestamp": "2026-12-25T07:12:26.947Z",
       "severity": "warning",
       "category": "DATA_QUALITY_ERROR",
       "source": "collection",
@@ -34,8 +34,8 @@
       "recoveryMethod": "Used previous day data"
     },
     {
-      "id": "err_1798095291924_63hgx5v",
-      "timestamp": "2026-12-24T06:54:51.924Z",
+      "id": "err_1798182765116_hdha9fm",
+      "timestamp": "2026-12-25T07:12:45.116Z",
       "severity": "error",
       "category": "HTTP_ERROR",
       "source": "collection",
@@ -46,14 +46,14 @@
       "details": {
         "error": "Could not find PDF URL in Volvo page",
         "url": "https://www.volvocars.com/tr/l/fiyat-listesi/",
-        "elapsed": 995,
+        "elapsed": 648,
         "isTimeout": false
       },
       "recovered": false
     },
     {
-      "id": "err_1798095291926_50dlwdq",
-      "timestamp": "2026-12-24T06:54:51.926Z",
+      "id": "err_1798182765118_u0z032p",
+      "timestamp": "2026-12-25T07:12:45.118Z",
       "severity": "warning",
       "category": "DATA_QUALITY_ERROR",
       "source": "collection",
