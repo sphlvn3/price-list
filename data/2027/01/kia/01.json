@@ -1,0 +1,41 @@
+{
+  "collectedAt": "2027-01-01T07:45:46.526Z",
+  "brand": "Kia",
+  "brandId": "kia",
+  "rowCount": 2,
+  "rows": [
+    {
+      "model": "XCEED",
+      "trim": "Cool",
+      "engine": "115 PS",
+      "transmission": "Otomatik",
+      "fuel": "Hybrid",
+      "priceRaw": "2.099.000 TL",
+      "priceNumeric": 2099000,
+      "brand": "Kia",
+      "priceListNumeric": 967383.8,
+      "priceCampaignNumeric": 2099000,
+      "powerHP": 115,
+      "engineDisplacement": "1.0L",
+      "transmissionType": "DCT",
+      "modelYear": 2026,
+      "isHybrid": true
+    },
+    {
+      "model": "Niro EV",
+      "trim": "Elegance",
+      "engine": "150 kW",
+      "transmission": "Otomatik",
+      "fuel": "Elektrik",
+      "priceRaw": "2.299.000 TL",
+      "priceNumeric": 2299000,
+      "brand": "Kia",
+      "priceListNumeric": 1524481.91,
+      "priceCampaignNumeric": 2299000,
+      "powerKW": 150,
+      "transmissionType": "AT",
+      "modelYear": 2026,
+      "isElectric": true
+    }
+  ]
+}
