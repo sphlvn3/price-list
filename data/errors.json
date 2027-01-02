@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T07:46:42.856Z",
-  "clearedAt": "2027-01-01T07:45:46.525Z",
+  "generatedAt": "2027-01-02T07:21:55.187Z",
+  "clearedAt": "2027-01-02T07:21:05.640Z",
   "errors": [
     {
-      "id": "err_1798789578145_rtmr24d",
-      "timestamp": "2027-01-01T07:46:18.145Z",
+      "id": "err_1798874495277_3v0kfas",
+      "timestamp": "2027-01-02T07:21:35.277Z",
       "severity": "error",
       "category": "HTTP_ERROR",
       "source": "collection",
@@ -15,14 +15,14 @@
       "details": {
         "error": "All 5 proxies failed for peugeot",
         "url": "https://kampanya.peugeot.com.tr/fiyat-listesi/fiyatlar.pdf",
-        "elapsed": 19449,
+        "elapsed": 21856,
         "isTimeout": false
       },
       "recovered": false
     },
     {
-      "id": "err_1798789578148_2q0chy0",
-      "timestamp": "2027-01-01T07:46:18.148Z",
+      "id": "err_1798874495280_9c036tz",
+      "timestamp": "2027-01-02T07:21:35.280Z",
       "severity": "warning",
       "category": "DATA_QUALITY_ERROR",
       "source": "collection",
@@ -34,8 +34,8 @@
       "recoveryMethod": "Used previous day data"
     },
     {
-      "id": "err_1798789598764_x3zs7wy",
-      "timestamp": "2027-01-01T07:46:38.764Z",
+      "id": "err_1798874511976_iqr22q6",
+      "timestamp": "2027-01-02T07:21:51.976Z",
       "severity": "error",
       "category": "HTTP_ERROR",
       "source": "collection",
@@ -46,14 +46,14 @@
       "details": {
         "error": "No valid Nissan price list found for years 2027, 2026",
         "url": "https://www.nissan.com.tr/fiyat-listesi/{year}-price-list.html",
-        "elapsed": 2195,
+        "elapsed": 2228,
         "isTimeout": false
       },
       "recovered": false
     },
     {
-      "id": "err_1798789598767_edrxrs6",
-      "timestamp": "2027-01-01T07:46:38.767Z",
+      "id": "err_1798874511978_0j1zeno",
+      "timestamp": "2027-01-02T07:21:51.978Z",
       "severity": "warning",
       "category": "DATA_QUALITY_ERROR",
       "source": "collection",
@@ -65,8 +65,8 @@
       "recoveryMethod": "Used previous day data"
     },
     {
-      "id": "err_1798789600296_lgl0xar",
-      "timestamp": "2027-01-01T07:46:40.296Z",
+      "id": "err_1798874512227_t1dzj4a",
+      "timestamp": "2027-01-02T07:21:52.227Z",
       "severity": "error",
       "category": "HTTP_ERROR",
       "source": "collection",
@@ -77,14 +77,14 @@
       "details": {
         "error": "No valid Honda price list found for years 2027, 2026",
         "url": "https://www.honda.com.tr/otomobil/otomobil-fiyat-listesi-{year}",
-        "elapsed": 1529,
+        "elapsed": 248,
         "isTimeout": false
       },
       "recovered": false
     },
     {
-      "id": "err_1798789600299_45vgup8",
-      "timestamp": "2027-01-01T07:46:40.299Z",
+      "id": "err_1798874512230_6iaqux4",
+      "timestamp": "2027-01-02T07:21:52.230Z",
       "severity": "warning",
       "category": "DATA_QUALITY_ERROR",
       "source": "collection",
@@ -96,8 +96,8 @@
       "recoveryMethod": "Used previous day data"
     },
     {
-      "id": "err_1798789602853_cd2tjqs",
-      "timestamp": "2027-01-01T07:46:42.853Z",
+      "id": "err_1798874515185_6oylky4",
+      "timestamp": "2027-01-02T07:21:55.185Z",
       "severity": "error",
       "category": "HTTP_ERROR",
       "source": "collection",
@@ -108,14 +108,14 @@
       "details": {
         "error": "Could not find PDF URL in Volvo page",
         "url": "https://www.volvocars.com/tr/l/fiyat-listesi/",
-        "elapsed": 608,
+        "elapsed": 1341,
         "isTimeout": false
       },
       "recovered": false
     },
     {
-      "id": "err_1798789602856_awojeeg",
-      "timestamp": "2027-01-01T07:46:42.856Z",
+      "id": "err_1798874515187_x624dey",
+      "timestamp": "2027-01-02T07:21:55.187Z",
       "severity": "warning",
       "category": "DATA_QUALITY_ERROR",
       "source": "collection",
